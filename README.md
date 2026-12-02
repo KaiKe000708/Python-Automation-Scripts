@@ -1,6 +1,6 @@
 # Python-Automation-Scripts
 
-Coleção de scripts em Python com interface gráfica (GUI), desenvolvidos para automatizar tarefas repetitivas de organização, verificação e conferência de arquivos — usados originalmente em rotinas de trabalho com arquivos de engenharia/topografia (DWG, KMZ, PDF).
+Coleção de scripts em Python com interface gráfica (GUI), desenvolvidos para automatizar tarefas repetitivas de organização, verificação e conferência de arquivos, usados originalmente em rotinas de trabalho com arquivos de engenharia/topografia (DWG, KMZ, PDF).
 
 Todos os scripts seguem o mesmo padrão visual (tema escuro, inspirado no GitHub Dark) e são construídos com [`customtkinter`](https://github.com/TomSchimansky/CustomTkinter).
 
